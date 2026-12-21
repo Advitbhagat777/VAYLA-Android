@@ -1,0 +1,6 @@
+# Copy this file to local.properties (do NOT commit real keys to git).
+# Android Studio fills sdk.dir automatically when opening the project.
+# sdk.dir=/Users/yourname/Library/Android/sdk
+
+# Optional: Default VAYLA companion proxy URL (recommended so no API key is in the APK)
+# VAYLA_PROXY_URL=https://your-server-url.example.com

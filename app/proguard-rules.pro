@@ -1,0 +1,2 @@
+-keep class com.vayla.assistant.data.** { *; }
+-dontwarn org.json.**

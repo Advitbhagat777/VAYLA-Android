@@ -1,0 +1,134 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Neural antenna node -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,23 L54,17" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,12.5 A3.0,3.0 0 1,1 53.99,12.5 Z" />
+
+    <!-- Side audio pods -->
+    <path
+        android:fillColor="#00B8D9"
+        android:pathData="M29,34 C26.8,34 25.5,35.6 25.5,37.8 L25.5,45.2 C25.5,47.4 26.8,49 29,49 L31.5,49 L31.5,34 Z" />
+    <path
+        android:fillColor="#00B8D9"
+        android:pathData="M79,34 C81.2,34 82.5,35.6 82.5,37.8 L82.5,45.2 C82.5,47.4 81.2,49 79,49 L76.5,49 L76.5,34 Z" />
+
+    <!-- Futuristic chamfered metallic helmet silhouette -->
+    <path
+        android:fillColor="#EBF5FF"
+        android:pathData="M38,23 L70,23 L77.5,30.5 L77.5,49 L70,58.5 L38,58.5 L30.5,49 L30.5,30.5 Z" />
+
+    <!-- Cobalt armored crown crest -->
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M43,23 L65,23 L62,27.5 L46,27.5 Z" />
+
+    <!-- Sleek angular dark visor -->
+    <path
+        android:fillColor="#050D1E"
+        android:pathData="M36.5,31.5 L71.5,31.5 L74.5,35.5 L74.5,46 L68.5,51.5 L57.5,51.5 L54,48.5 L50.5,51.5 L39.5,51.5 L33.5,46 L33.5,35.5 Z" />
+
+    <!-- Glowing cyan visor beam / cyber eyes -->
+    <path
+        android:fillColor="#22D3EE"
+        android:fillAlpha="0.30"
+        android:pathData="M37,37 L50,39.5 L48.5,45 L38,44 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M38,38.5 L49,40.5 L48,43.5 L39,43 Z" />
+
+    <path
+        android:fillColor="#22D3EE"
+        android:fillAlpha="0.30"
+        android:pathData="M71,37 L58,39.5 L59.5,45 L70,44 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M70,38.5 L59,40.5 L60,43.5 L69,43 Z" />
+
+    <!-- Neural bridge pulse -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M50,42 L54,39.5 L58,42" />
+
+    <!-- Chin telemetry bar -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M47,54.8 L61,54.8" />
+
+    <!-- "VAYLA AI" geometric vector wordmark inside safe zone (X: 24..84, Y: 66..80) -->
+    <!-- V -->
+    <path
+        android:strokeColor="#F0F9FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,66.5 L27,74 L30,66.5" />
+    <!-- A -->
+    <path
+        android:strokeColor="#F0F9FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32.5,74 L35.5,66.5 L38.5,74 M33.5,71.8 L37.5,71.8" />
+    <!-- Y -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M41,66.5 L43.5,70.3 L46,66.5 M43.5,70.3 L43.5,74" />
+    <!-- L -->
+    <path
+        android:strokeColor="#F0F9FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M49,66.5 L49,74 L53,74" />
+    <!-- A -->
+    <path
+        android:strokeColor="#F0F9FF"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M55.5,74 L58.5,66.5 L61.5,74 M56.5,71.8 L60.5,71.8" />
+
+    <!-- Spacer accent dot -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M65.5,69.2 A1.2,1.2 0 1,1 65.49,69.2 Z" />
+
+    <!-- A (in AI) -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M69,74 L72,66.5 L75,74 M70,71.8 L74,71.8" />
+    <!-- I (in AI) -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:pathData="M78,66.5 L82,66.5 M80,66.5 L80,74 M78,74 L82,74" />
+
+    <!-- Futuristic underline energy rail -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.65"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M30,78.5 L78,78.5" />
+</vector>
